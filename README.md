@@ -24,7 +24,7 @@ class TevezMarketing:
         self.location = "Ibagué, Tolima 🇨🇴"
         self.mission = "Construir máquinas de ventas, no hacer marketing cosmético"
         self.specialization = "Infraestructura Digital Propia + GEO Optimización para Motores Generativos"
-        self.years_experience = "7+ años"
+        self.years_experience = "6+ años"
     
     def core_focus(self):
         return [
@@ -585,8 +585,8 @@ Sin intervención humana pasos 1-3. Solo humano en cierre.
 
 | Área | Nivel | Experiencia |
 |------|-------|-------------|
-| 🏗️ **Infraestructura Digital Propia** | ⭐⭐⭐⭐⭐ | 7+ años (core) |
-| 🎯 **Estrategia Marketing Digital** | ⭐⭐⭐⭐⭐ | 7+ años |
+| 🏗️ **Infraestructura Digital Propia** | ⭐⭐⭐⭐⭐ | 6+ años (core) |
+| 🎯 **Estrategia Marketing Digital** | ⭐⭐⭐⭐⭐ | 6+ años |
 | 🤖 **Automatización & IA en Producción** | ⭐⭐⭐⭐⭐ | Avanzado |
 | 📱 **Publicidad Multiplataforma** | ⭐⭐⭐⭐⭐ | Experto |
 | 🔍 **SEO Local & Geolocalización** | ⭐⭐⭐⭐⭐ | Especialista Tolima |
