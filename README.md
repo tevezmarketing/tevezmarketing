@@ -20,7 +20,7 @@
 class TevezMarketing:
     def __init__(self):
         self.name = "Carlos Tevez"
-        self.role = "Full Stack Marketer | Systems Builder | Marketing Digital"
+        self.role = "Fundador y Director | Systems Builder & Estratega Digital"
         self.location = "Ibagué, Tolima 🇨🇴"
         self.mission = "Construir máquinas de ventas, no hacer marketing cosmético"
         self.specialization = "Infraestructura Digital Propia + GEO Optimización para Motores Generativos"
@@ -622,10 +622,10 @@ Sin intervención humana pasos 1-3. Solo humano en cierre.
 ### Conecta Conmigo
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/573170183313?text=Hola%20vi%20tu%20perfil%20en%20GitHub%20y%20necesito%20una%20auditoría%20gratuita)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlos@tevezmarketing.digital)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hola@tevezmarketing.digital)
 [![Website](https://img.shields.io/badge/Website-6A0572?style=for-the-badge&logo=internet-explorer&logoColor=white)](https://tevezmarketing.digital)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/tevezmarketing)
-[![Instagram](https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/tevezmarketing)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/tevezmarketing)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlostevezibague/)
 
 **Ubicación:** 📍 Ibagué, Tolima, Colombia 🇨🇴  
 **Horario:** Lunes-Viernes 8am-6pm (UTC-5) | Chat 24/7
