@@ -94,7 +94,7 @@ Acompañamos sin costo en marketing digital y transferencia tecnológica a organ
 
 **[Escríbenos por WhatsApp](https://wa.me/573170183313)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6A0572,2D1B4E,1a1a2e&height=100&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,65:111111,100:FFC300&height=100&section=footer" width="100%" alt=""/>
 
 **© TevezMarketing · Ingeniería de marketing desde el Tolima**
 
