@@ -25,6 +25,12 @@ Soy **Carlos Tevez**, fundador de TevezMarketing y Full Stack Marketer con más 
 
 ## ⚙️ Qué hacemos
 
+### Estrategia y estudio de mercado
+Antes de invertir, estudiamos con responsabilidad el mercado de cada cliente para definir qué es viable. Con ese diagnóstico diseñamos la estrategia de marketing y optimizamos las ventas.
+
+### Administración de publicidad
+Gestionamos campañas en Google, Meta y TikTok orientadas a ventas, con seguimiento y optimización continua.
+
 ### Web, SEO, AEO y GEO
 Arquitectura web ultrarrápida alineada a Core Web Vitals, contenido que responde preguntas reales, JSON-LD `@graph` y metadatos adaptativos para ganar visibilidad en Google, en las respuestas directas y en motores de IA.
 
