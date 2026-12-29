@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6A0572,2D1B4E,1a1a2e&height=260&section=header&text=TevezMarketing&fontSize=72&fontColor=fff&desc=Ingenier%C3%ADa%20de%20Marketing%20de%20Precisi%C3%B3n&descAlignY=65" width="100%" alt="TevezMarketing"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,65:111111,100:FFC300&height=260&section=header&text=TevezMarketing&fontSize=72&fontColor=fff&desc=Ingenier%C3%ADa%20de%20Marketing%20de%20Precisi%C3%B3n&descAlignY=65" width="100%" alt="TevezMarketing"/>
 
 ### El brazo ejecutor de tu empresa
 
