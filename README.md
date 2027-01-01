@@ -14,6 +14,7 @@ Desde Ibagué, Tolima 🇨🇴, hacia mercados globales.
 [![Sitio web](https://img.shields.io/badge/Sitio_web-6A0572?style=for-the-badge)](https://tevezmarketing.digital)
 [![Google Business](https://img.shields.io/badge/Google_Business-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://share.google/4bdy5vk5IFl3xBcgs)
 [![Sortlist](https://img.shields.io/badge/Sortlist-111111?style=for-the-badge)](https://www.sortlist.com/es/agency/tevezmarketing)
+[![Clutch](https://img.shields.io/badge/Clutch-FF3D2E?style=for-the-badge)](https://clutch.co/profile/tevezmarketing)
 [![LinkedIn Carlos](https://img.shields.io/badge/LinkedIn-Carlos_Tevez-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/carlostevezibague/)
 [![LinkedIn Empresa](https://img.shields.io/badge/LinkedIn-Empresa-0A66C2?style=for-the-badge)](https://www.linkedin.com/company/tevezmarketing)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/573170183313?text=Hola%2C%20vi%20su%20perfil%20en%20GitHub%20y%20quiero%20una%20auditor%C3%ADa)
@@ -103,6 +104,7 @@ Acompañamos sin costo en marketing digital y transferencia tecnológica a organ
 - **Sitio web:** [tevezmarketing.digital](https://tevezmarketing.digital)
 - **Ficha de Google Business:** [TevezMarketing en Google](https://share.google/4bdy5vk5IFl3xBcgs)
 - **Sortlist:** [TevezMarketing en Sortlist](https://www.sortlist.com/es/agency/tevezmarketing)
+- **Clutch:** [TevezMarketing en Clutch](https://clutch.co/profile/tevezmarketing)
 - **LinkedIn:** [Carlos Tevez](https://www.linkedin.com/in/carlostevezibague/) · [TevezMarketing](https://www.linkedin.com/company/tevezmarketing)
 
 <div align="center">
